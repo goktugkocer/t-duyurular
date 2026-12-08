@@ -14,6 +14,63 @@ Nasıl yazılır:
 - En yeni tarih en üstte listelenir; aynı tarihliler bu dosyadaki sırayla.
 - Yeni duyurular kullanıcıya "YENİ" etiketiyle gösterilir.
 
+## 2026-12-08 | Yenilik | Ürün Transferi Onayla
+
+Mağazalardan deponuza gelen merkeze iadeleri telefondan okutun, kaydedin ve eksik / fazla dahil onaylayın.
+
+### Nerede?
+- **Mağaza > Transfer İşlemleri > Ürün Transferi Onayla** ("Ürün Transferi Onayla" yetkisiyle görünür)
+- Onaylanmamış iadeler mağazaya göre listelenir; mağaza çipleriyle süzülür
+- İrsaliye referans no ya da seri no ile arayın: **0189** yazmak yeter
+- Kartta seri no, adet, tarih ve kaç gündür beklediği yazar; yarım okutulanlar **sarı** işaretlidir
+
+### Okutma
+- Mağaza Transfer İrsaliyesi ile aynı: tek tek, **el terminaliyle** ya da **kamerayla toplu**
+- **Beklenen / Okutulan / Eksik / Fazla / İrsaliyede yok** sayaçları
+- İrsaliyedeki ürünler **Eksik / Fazla / Tamam** olarak süzülür; satıra dokunup adet elle girilir
+- **Varsayılan Ata** (Nebim'deki gibi): hiç okutulmamış ürünler irsaliye adedi kadar sayılır; toplu ya da satır satır. Okuttuklarınıza dokunulmaz
+- Fazla gelen ve irsaliyede olmayan ürün pencereyle uyarır; toplu okutmada okutmalar sırada bekler, **hiçbiri kaybolmaz**
+
+### Kaydet ve Onayla
+- **Kaydet**: okutulanları onaylamadan kaydeder. İrsaliye birkaç seferde, farklı telefonlardan okutulabilir
+- **Onayla**: eksik / fazla dahil irsaliyeyi Nebim'de onaylar
+- Okutmalar önce telefona yazılır, birkaç saniyede kendiliğinden kaydedilir. Bağlantı koparsa telefonda bekler
+- İki telefon aynı irsaliyeyi okutursa ikisinin okutmaları toplanır
+
+> Şimdilik yalnız merkeze iadeler. İrsaliyede olmayan ürünler ayrıca kaydedilir, Nebim'e yazılmaz.
+
+## 2026-12-08 | Yenilik | Kadın / Erkek ciro ve hedefler
+
+Ciro ekranları ve Hedef Kontrol Raporu artık Kadın / Erkek kırılımını ve hedeflerini gösteriyor.
+
+- **Mağaza Cirosu**: Kadın / Erkek / diğer kutuları; hedefi olanlarda hedef, ilerleme ve kalan
+- **Satılan Ürün Durumu**: cinsiyet süzgeci; markaya dokununca ürün kodları fotoğraf, adet ve ciroyla açılır
+- **Mağaza Ciro Raporu**: mağaza başına Kadın / Erkek hedef çubukları
+- **Hedef Kontrol Raporu**: ayın gidişatı (beklenen, plan farkı, ay sonu tahmini, günlük gereken), sıralama ve mağaza detayı
+
+## 2026-12-08 | İyileştirme | Ürün resimleri her yerde
+
+Ürün resimleri tek görünümde; dokununca büyük açılır, iki parmakla yakınlaştırılır.
+
+- **Ürün transferi**: oluşturma, önizleme ve talep / onay kartlarında kaynak ve hedef ürünün resmi
+- **Stok / Fiyat / Kampanya / Ürün Kodu**: fotoğraf Ürün Bilgileri kartında; birden çok fotoğraf arasında kaydırılır
+- **Talepler, Satışa Açma, Mağaza Talepleri**: aynı resim görünümü
+- Büyüteç yalnız fotoğraf yüklenince çıkar; başka ürüne geçince önceki ürünün resmi kalmaz
+
+## 2026-12-08 | İyileştirme | Yetkiler ekranı ve rozetler
+
+- **Kullanıcı yetkileri**: değişenler Verilecek / Kaldırılacak işaretli; "Verilenler" süzgeci, tümünü aç / kapat, kodla arama
+- Kaydet çubuğu altta sabit (özet, Geri Al); kaydetmeden çıkarken sorar
+- Alt bardaki **Sayfalar** sekmesi her sayfa yetkilisine görünür; bekleyen talep sayısı rozetle
+- Onay bekleyen kullanıcı rozeti Profil ve Yönetim Paneli'nde
+
+## 2026-12-08 | Düzeltme | Küçük düzeltmeler
+
+- Trendyol bayi satışında aktarımla ürün eklerken çift ses çalmıyor
+- Red nedeni alanında ikon, yazı ve klavye düğmesi aynı hizada
+- Ürün transferi önizlemesinde "envanter yetmiyor" uyarısı üstte, kaydırmadan görünür
+- AI Ürün Görselleri bölümü kaldırıldı
+
 ## 2026-12-08 | Yenilik | Mağaza Talepleri
 
 Mağazaların masaüstü programından açtığı ürün taleplerini artık telefondan onaylayıp reddedebilirsiniz: **Ana sayfa > Talepler > Mağaza Talepleri**.
