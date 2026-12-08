@@ -14,6 +14,48 @@ Nasıl yazılır:
 - En yeni tarih en üstte listelenir; aynı tarihliler bu dosyadaki sırayla.
 - Yeni duyurular kullanıcıya "YENİ" etiketiyle gösterilir.
 
+## 2026-12-08 | Yenilik | Mağaza Talepleri
+
+Mağazaların masaüstü programından açtığı ürün taleplerini artık telefondan onaylayıp reddedebilirsiniz: **Ana sayfa > Talepler > Mağaza Talepleri**.
+
+### Kim görür
+- Kadın talepleri **Kadın Ürün Talebi Onayı**, erkek talepleri **Erkek Ürün Talebi Onayı** yetkisiyle görünür
+- Unisex / Aksesuar talepleri iki yetkiden biriyle görünür
+- İki yetkisi olan, üstteki **Kadın / Erkek** düğmeleriyle geçer
+
+### Liste
+- Önce mağaza seçilir; yanında bekleyen talep sayısı yazar. Müşteri talebi olan mağaza önde ve sarı işaretlidir
+- **Müşteri talepleri** her zaman ayrı başlık altında en üstte; her bölümde **en yeni talep en üstte**
+- Kartta ürün fotoğrafı ve adı, talep türü (**Müşteri / Reyon / Vitrin**), renk, beden, adet, talebi açan kişi ve kaç gündür beklediği yazar (3 gün ve üstü kırmızı)
+- Fotoğrafa dokununca **büyük açılır**, iki parmakla yakınlaştırılır
+
+### Onay ve red
+- Talepleri tek tek ya da **Tümünü seç** ile seçip alttaki **Onayla** / **Reddet** ile toplu işleyin
+- Reddederken neden yazmak zorunludur; neden mağazaya iletilir
+- Onaylayanın / reddedenin adı kaydedilir; masaüstünden aynı anda işlenen talep ikinci kez onaylanmaz
+
+> Yetkiyi yöneticiniz Yönetim > Yetkilendirme'den verir.
+
+## 2026-12-08 | Yenilik | Mağaza talebi bildirimleri
+
+Mağazadan yeni talep gelince ve talep sonuçlanınca bildirim gelir.
+
+- Yeni talep: yaklaşık 30 saniye içinde ilgili kadın / erkek yetkililerine *"Bornova mağazasından yeni kadın ürün talebi (3 talep, 7 adet)"* gibi bildirim gider; bildirime ya da Mesajlar'daki **Talepleri Aç**'a dokununca Mağaza Talepleri açılır
+- Onay / red: talebi açan mağazanın kullanıcılarına bildirim gider (red nedeniyle)
+
+## 2026-12-08 | İyileştirme | Açılış ve yükleme yüzdesi
+
+Uygulama açılırken artık logoda takılı kalmıyor; logonun altında yükleme yüzdesi ve ilerleme çubuğu görünür.
+
+- Açılışta bir servis yanıt vermezse o adım kısa sürede atlanır, uygulama açılmaya devam eder
+
+## 2026-12-08 | İyileştirme | Red penceresi ve görünüm
+
+Reddetme penceresinde klavye ve ekran renkleri iyileştirildi.
+
+- Red nedeni penceresi açılınca **klavye kendiliğinden açılır**; açılmazsa yazı alanındaki **⌨️** düğmesiyle yeniden açılır (Ürün Transferi'nde de)
+- Pencereler, alt paneller ve dokunma efektleri uygulamanın tema renklerinde
+
 ## 2026-10-07 | Yenilik | Etiket sepeti
 
 Farklı ürünlerin etiketlerini sepette biriktirip hepsini tek seferde basabilirsiniz.
